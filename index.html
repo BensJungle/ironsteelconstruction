@@ -4,8 +4,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Iron Steel Construction | East Texas Metal Buildings</title>
-<meta name="description" content="Plan your next metal building, workshop, garage or barndominium in East Texas with Iron Steel Construction.">
+<title>Iron Steel Construction | East Texas Metal Buildings & Roofing</title>
+<meta name="description" content="Metal buildings, construction, metal roofing, asphalt shingles and roof repairs in East Texas. Contact Iron Steel Construction to discuss your next project.">
 <meta name="theme-color" content="#15191c">
 
 <style>
@@ -56,6 +56,13 @@ nav a {
   text-decoration: none;
   margin-right: 15px;
   font-size: 13px;
+}
+
+.header-phone {
+  color: #e49a61;
+  text-decoration: none;
+  font-size: 17px;
+  font-weight: bold;
 }
 
 .hero {
@@ -109,6 +116,19 @@ h1 {
   background: #903b16;
 }
 
+.button-outline {
+  background: transparent;
+  border: 1px solid #e49a61;
+  color: white;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 25px;
+}
+
 section {
   padding: 65px 6%;
 }
@@ -153,6 +173,11 @@ h2 {
   color: #62686d;
 }
 
+.service a {
+  color: #ad4d20;
+  font-weight: bold;
+}
+
 .number {
   color: #ad4d20;
   font-size: 28px;
@@ -189,6 +214,35 @@ h2 {
   padding: 30px;
   border-radius: 8px;
   box-shadow: 0 5px 30px #0000000c;
+}
+
+.manager {
+  max-width: 800px;
+  margin: auto;
+  background: white;
+  padding: 35px;
+  border-radius: 8px;
+  border-top: 5px solid #ad4d20;
+  box-shadow: 0 5px 30px #0000000c;
+}
+
+.manager h2 {
+  margin-bottom: 5px;
+}
+
+.manager-role {
+  color: #ad4d20;
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 0;
+}
+
+.manager li {
+  margin-bottom: 8px;
+}
+
+.manager .button {
+  margin-top: 15px;
 }
 
 label {
@@ -255,6 +309,15 @@ footer a {
   overflow-wrap: anywhere;
 }
 
+.footer-phone {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+[hidden] {
+  display: none !important;
+}
+
 @media(max-width:600px) {
   .hero {
     padding: 75px 6%;
@@ -264,12 +327,15 @@ footer a {
     padding: 45px 5%;
   }
 
-  .quote {
+  .quote, .manager {
     padding: 20px;
   }
 
-  form .button {
+  form .button,
+  .manager .button,
+  .hero-buttons .button {
     width: 100%;
+    text-align: center;
   }
 }
 </style>
@@ -286,38 +352,55 @@ footer a {
   <nav>
     <a href="#services">Services</a>
     <a href="#locations">Locations</a>
+    <a href="#project-contact">Contact</a>
     <a href="#quote">Get a Quote</a>
   </nav>
+
+  <a class="header-phone" href="tel:+19033454080">
+    (903) 345-4080
+  </a>
 </header>
 
 <div class="hero">
   <div class="hero-content">
-    <div class="eyebrow">EAST TEXAS | METAL BUILDINGS</div>
+
+    <div class="eyebrow">
+      EAST TEXAS | CONSTRUCTION &amp; ROOFING
+    </div>
 
     <h1>Built Strong.<br>Built for Texas.</h1>
 
     <p>
-      Your land. Your vision. Your next building.
-      Explore metal building solutions for your home,
-      business, ranch or workshop.
+      Your land. Your vision. Your next project.
+      Explore metal building, construction and roofing
+      solutions for your home, business, ranch or workshop.
     </p>
 
-    <a class="button" href="#quote">
-      PLAN YOUR BUILDING
-    </a>
+    <div class="hero-buttons">
+
+      <a class="button" href="#quote">
+        PLAN YOUR PROJECT
+      </a>
+
+      <a class="button button-outline" href="tel:+19033454080">
+        CALL NOW
+      </a>
+
+    </div>
   </div>
 </div>
 
 <section id="services">
   <div class="container">
 
-    <div class="eyebrow">BUILDING SOLUTIONS</div>
+    <div class="eyebrow">BUILDING &amp; ROOFING SOLUTIONS</div>
 
     <h2>What Are You Building?</h2>
 
     <p class="section-intro">
-      From personal workshops to commercial spaces,
-      start planning a building that fits your needs.
+      From personal workshops and commercial spaces
+      to roofing installations and repairs,
+      start planning a project that fits your needs.
     </p>
 
     <div class="grid">
@@ -344,7 +427,7 @@ footer a {
 
       <div class="service">
         <div class="number">03</div>
-        <h3>Garages & Storage</h3>
+        <h3>Garages &amp; Storage</h3>
         <p>
           Protect your vehicles, equipment,
           recreational toys and investments.
@@ -372,39 +455,88 @@ footer a {
         <a href="#quote">Plan your project</a>
       </div>
 
+      <div class="service">
+        <div class="number">06</div>
+        <h3>Metal Roofing</h3>
+        <p>
+          Explore durable metal roofing options
+          for residential and commercial properties.
+        </p>
+        <a href="#quote" data-project="Metal Roofing">
+          Request a roofing quote
+        </a>
+      </div>
+
+      <div class="service">
+        <div class="number">07</div>
+        <h3>Asphalt Shingle Roofing</h3>
+        <p>
+          Asphalt shingle roofing installation
+          and replacement for your property.
+        </p>
+        <a href="#quote" data-project="Asphalt Shingle Roofing">
+          Request a roofing quote
+        </a>
+      </div>
+
+      <div class="service">
+        <div class="number">08</div>
+        <h3>Roof Repairs</h3>
+        <p>
+          Assistance with roof leaks, storm damage,
+          damaged shingles and general roof maintenance.
+        </p>
+        <a href="#quote" data-project="Roof Repairs">
+          Request a repair quote
+        </a>
+      </div>
+
     </div>
   </div>
 </section>
 
 <section class="dark">
   <div class="container">
+
     <div class="eyebrow">OUR APPROACH</div>
     <h2>Construction Starts With a Plan.</h2>
 
     <div class="grid">
+
       <div>
         <div class="number">01</div>
         <h3>Tell Us Your Vision</h3>
-        <p>Choose your building type, dimensions and location.</p>
+        <p>
+          Tell us about your construction or roofing
+          project and its location.
+        </p>
       </div>
 
       <div>
         <div class="number">02</div>
         <h3>Explore Your Options</h3>
-        <p>Identify the materials and services your project requires.</p>
+        <p>
+          Identify the materials and services
+          your project requires.
+        </p>
       </div>
 
       <div>
         <div class="number">03</div>
         <h3>Prepare for Construction</h3>
-        <p>Review pricing and contractor availability before committing.</p>
+        <p>
+          Review pricing and contractor availability
+          before committing.
+        </p>
       </div>
+
     </div>
   </div>
 </section>
 
 <section id="locations" class="dark">
   <div class="container">
+
     <div class="eyebrow">OUR INITIAL MARKET</div>
     <h2>Focused on East Texas.</h2>
 
@@ -425,14 +557,54 @@ footer a {
       <div class="city">Canton</div>
       <div class="city">Mineola</div>
     </div>
+
   </div>
+</section>
+
+<section id="project-contact">
+
+  <div class="manager">
+
+    <div class="eyebrow">YOUR PROJECT CONTACT</div>
+
+    <h2>Jean Garcia</h2>
+
+    <p class="manager-role">
+      Project Manager &amp; Roofing Specialist
+    </p>
+
+    <p>
+      Experienced in metal building construction,
+      roofing and property repairs. Contact Jean
+      directly to discuss your project, explore your
+      options and request a quote.
+    </p>
+
+    <ul>
+      <li>Metal building construction</li>
+      <li>Metal roofing</li>
+      <li>Asphalt shingle roofing</li>
+      <li>Roof repairs and maintenance</li>
+    </ul>
+
+    <a class="button" href="tel:+19033454080">
+      CALL (903) 345-4080
+    </a>
+
+    <p class="notice">
+      Speak directly with your project contact
+      about your construction or roofing needs.
+    </p>
+
+  </div>
+
 </section>
 
 <section id="quote">
   <div class="quote">
 
     <div class="eyebrow">PROJECT PLANNER</div>
-    <h2>Design Your Building</h2>
+    <h2>Plan Your Next Project</h2>
 
     <p>
       Tell us what you have in mind.
@@ -441,54 +613,103 @@ footer a {
 
     <form id="quoteForm">
 
-      <label for="type">Building type</label>
+      <label for="type">Project type</label>
+
       <select id="type" required>
         <option>Metal Workshop</option>
         <option>Barndominium</option>
         <option>Garage</option>
         <option>Agricultural Building</option>
         <option>Commercial Building</option>
+        <option>Metal Roofing</option>
+        <option>Asphalt Shingle Roofing</option>
+        <option>Roof Repairs</option>
         <option>Other Construction Project</option>
       </select>
 
-      <div class="dimensions">
+      <div id="buildingFields">
 
-        <div>
-          <label for="width">Width (ft)</label>
-          <input id="width" type="number" min="1" max="1000" value="40" required>
+        <div class="dimensions">
+
+          <div>
+            <label for="width">Width (ft)</label>
+            <input id="width" type="number" min="1" max="1000" value="40" required>
+          </div>
+
+          <div>
+            <label for="length">Length (ft)</label>
+            <input id="length" type="number" min="1" max="1000" value="60" required>
+          </div>
+
+          <div>
+            <label for="height">Height (ft)</label>
+            <input id="height" type="number" min="1" max="100" value="14" required>
+          </div>
+
         </div>
 
-        <div>
-          <label for="length">Length (ft)</label>
-          <input id="length" type="number" min="1" max="1000" value="60" required>
+        <div class="area">
+          Building size: <span id="area">2,400</span> sq. ft.
         </div>
 
-        <div>
-          <label for="height">Height (ft)</label>
-          <input id="height" type="number" min="1" max="100" value="14" required>
-        </div>
+        <label for="foundation">
+          Do you need a concrete foundation?
+        </label>
+
+        <select id="foundation">
+          <option>Yes</option>
+          <option>No</option>
+          <option>Not sure</option>
+        </select>
+
+        <label for="land">
+          Do you already own the land?
+        </label>
+
+        <select id="land">
+          <option>Yes</option>
+          <option>No</option>
+          <option>Currently purchasing</option>
+        </select>
 
       </div>
 
-      <div class="area">
-        Building size: <span id="area">2,400</span> sq. ft.
+      <div id="roofingFields" hidden>
+
+        <label for="propertyType">Property type</label>
+
+        <select id="propertyType">
+          <option>Residential</option>
+          <option>Commercial</option>
+          <option>Agricultural</option>
+          <option>Other</option>
+        </select>
+
+        <label for="roofSize">
+          Approximate roof size (sq. ft.), if known
+        </label>
+
+        <input id="roofSize" type="number" min="1" placeholder="Optional">
+
+        <label for="roofCondition">
+          What does your roof need?
+        </label>
+
+        <select id="roofCondition">
+          <option>New roof installation</option>
+          <option>Complete roof replacement</option>
+          <option>Storm damage repair</option>
+          <option>Leak repair</option>
+          <option>General repairs</option>
+          <option>Not sure / Need an assessment</option>
+        </select>
+
       </div>
 
-      <label for="foundation">Do you need a concrete foundation?</label>
-      <select id="foundation">
-        <option>Yes</option>
-        <option>No</option>
-        <option>Not sure</option>
-      </select>
+      <label for="timeline">
+        When would you like to start?
+      </label>
 
-      <label for="land">Do you already own the land?</label>
-      <select id="land">
-        <option>Yes</option>
-        <option>No</option>
-        <option>Currently purchasing</option>
-      </select>
-
-      <label for="timeline">When would you like to build?</label>
       <select id="timeline">
         <option>As soon as possible</option>
         <option>Within 3 months</option>
@@ -498,20 +719,25 @@ footer a {
       </select>
 
       <label for="zip">Project ZIP code</label>
+
       <input id="zip" type="text" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" placeholder="75601" required>
 
       <label for="notes">Additional project details</label>
-      <textarea id="notes" rows="4" maxlength="1500" placeholder="Doors, windows, insulation or other requirements..."></textarea>
+
+      <textarea id="notes" rows="4" maxlength="1500" placeholder="Describe your construction project, roofing needs or other requirements..."></textarea>
 
       <h3>Your Contact Information</h3>
 
       <label for="customerName">Full name</label>
+
       <input id="customerName" type="text" autocomplete="name" placeholder="Your full name" required>
 
       <label for="customerPhone">Phone number</label>
+
       <input id="customerPhone" type="tel" autocomplete="tel" placeholder="Your phone number" required>
 
       <label for="customerEmail">Email address</label>
+
       <input id="customerEmail" type="email" autocomplete="email" placeholder="Your email address" required>
 
       <br><br>
@@ -529,6 +755,12 @@ footer a {
       <div id="result" hidden></div>
 
       <p class="notice">
+        Prefer to speak directly with someone?
+        Call our project manager at
+        <a href="tel:+19033454080">(903) 345-4080</a>.
+      </p>
+
+      <p class="notice">
         Having trouble sending your request?
         Email us directly at
         <a href="mailto:quotes@ironsteelconstruction.com">
@@ -541,15 +773,29 @@ footer a {
 </section>
 
 <footer>
+
   <strong>IRON STEEL CONSTRUCTION</strong>
-  <p>East Texas | Metal Building Solutions</p>
+
+  <p>East Texas | Construction &amp; Roofing Solutions</p>
+
+  <p>Jean Garcia | Project Manager</p>
+
+  <p>
+    <a class="footer-phone" href="tel:+19033454080">
+      (903) 345-4080
+    </a>
+  </p>
+
   <p>
     <a href="mailto:quotes@ironsteelconstruction.com">
       quotes@ironsteelconstruction.com
     </a>
   </p>
+
   <p>ironsteelconstruction.com</p>
+
   <p>© <span id="year"></span> Iron Steel Construction.</p>
+
 </footer>
 
 <script>
@@ -557,21 +803,91 @@ const get = id => document.getElementById(id);
 
 const businessEmail = 'quotes@ironsteelconstruction.com';
 
+const roofingTypes = [
+  'Metal Roofing',
+  'Asphalt Shingle Roofing',
+  'Roof Repairs'
+];
+
+function isRoofing() {
+  return roofingTypes.includes(get('type').value);
+}
+
 function updateArea() {
   const width = Math.max(0, Number(get('width').value));
   const length = Math.max(0, Number(get('length').value));
-  get('area').textContent = (width * length).toLocaleString();
+
+  get('area').textContent =
+    (width * length).toLocaleString();
 }
+
+function updateProjectType() {
+
+  const roofing = isRoofing();
+
+  get('buildingFields').hidden = roofing;
+  get('roofingFields').hidden = !roofing;
+
+  ['width', 'length', 'height'].forEach(id => {
+    get(id).required = !roofing;
+  });
+
+  get('buildingFields')
+    .querySelectorAll('input, select')
+    .forEach(field => {
+      field.disabled = roofing;
+    });
+
+  get('roofingFields')
+    .querySelectorAll('input, select')
+    .forEach(field => {
+      field.disabled = !roofing;
+    });
+
+}
+
+get('type').addEventListener('change', updateProjectType);
 
 get('width').addEventListener('input', updateArea);
 get('length').addEventListener('input', updateArea);
 
+document.querySelectorAll('[data-project]').forEach(link => {
+
+  link.addEventListener('click', function() {
+
+    get('type').value = this.dataset.project;
+    updateProjectType();
+
+  });
+
+});
+
 get('quoteForm').addEventListener('submit', function(event) {
+
   event.preventDefault();
 
   updateArea();
 
+  const projectDetails = isRoofing()
+    ? [
+        'Property type: ' + get('propertyType').value,
+        'Approximate roof size: ' +
+          (get('roofSize').value
+            ? get('roofSize').value + ' sq. ft.'
+            : 'Not sure'),
+        'Roofing needs: ' + get('roofCondition').value
+      ]
+    : [
+        'Dimensions: ' + get('width').value + ' x ' +
+          get('length').value + ' x ' +
+          get('height').value + ' ft',
+        'Floor area: ' + get('area').textContent + ' sq. ft.',
+        'Concrete foundation: ' + get('foundation').value,
+        'Land ownership: ' + get('land').value
+      ];
+
   const summary = [
+
     'NEW PROJECT QUOTE REQUEST',
     '',
     'CUSTOMER INFORMATION',
@@ -580,17 +896,16 @@ get('quoteForm').addEventListener('submit', function(event) {
     'Email: ' + get('customerEmail').value,
     '',
     'PROJECT SPECIFICATIONS',
-    'Building: ' + get('type').value,
-    'Dimensions: ' + get('width').value + ' x ' +
-      get('length').value + ' x ' + get('height').value + ' ft',
-    'Floor area: ' + get('area').textContent + ' sq. ft.',
-    'Concrete foundation: ' + get('foundation').value,
-    'Land ownership: ' + get('land').value,
+    'Project: ' + get('type').value,
+
+    ...projectDetails,
+
     'Timeline: ' + get('timeline').value,
     'ZIP code: ' + get('zip').value,
     'Notes: ' + (get('notes').value || 'None'),
     '',
     'Please contact me regarding pricing and availability.'
+
   ].join('\n');
 
   const subject = 'New Quote Request - ' +
@@ -608,10 +923,14 @@ get('quoteForm').addEventListener('submit', function(event) {
   get('result').hidden = false;
 
   window.location.href = emailLink;
+
 });
 
 get('year').textContent = new Date().getFullYear();
+
 updateArea();
+updateProjectType();
+
 </script>
 
 </body>
