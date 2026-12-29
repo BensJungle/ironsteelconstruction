@@ -1,0 +1,562 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Iron Steel Construction | East Texas Metal Buildings</title>
+<meta name="description" content="Plan your next metal building, workshop, garage or barndominium in East Texas with Iron Steel Construction.">
+<meta name="theme-color" content="#15191c">
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f3f3f1;
+  color: #20262b;
+  line-height: 1.6;
+}
+
+header {
+  background: #15191c;
+  color: white;
+  padding: 20px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: 900;
+  letter-spacing: 3px;
+  line-height: 1.1;
+}
+
+.logo small {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 5px;
+  margin-top: 7px;
+  color: #b8bec3;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-right: 15px;
+  font-size: 13px;
+}
+
+.hero {
+  background: linear-gradient(120deg,#15191c,#343d44);
+  color: white;
+  padding: 100px 7%;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-content {
+  max-width: 750px;
+  position: relative;
+  z-index: 1;
+}
+
+.eyebrow {
+  color: #e49a61;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+h1 {
+  font-size: clamp(42px,8vw,80px);
+  line-height: 1.05;
+  margin: 20px 0;
+  letter-spacing: -2px;
+}
+
+.hero p {
+  max-width: 550px;
+  color: #d0d5d8;
+  font-size: 18px;
+}
+
+.button {
+  display: inline-block;
+  background: #ad4d20;
+  color: white;
+  text-decoration: none;
+  border: none;
+  padding: 17px 26px;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.button:hover {
+  background: #903b16;
+}
+
+section {
+  padding: 65px 6%;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+h2 {
+  font-size: clamp(28px,5vw,42px);
+  line-height: 1.15;
+  margin: 10px 0 20px;
+}
+
+.section-intro {
+  max-width: 650px;
+  color: #62686d;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
+  gap: 20px;
+  margin-top: 35px;
+}
+
+.service {
+  background: white;
+  padding: 28px;
+  border-top: 4px solid #ad4d20;
+  border-radius: 4px;
+  box-shadow: 0 5px 20px #00000008;
+}
+
+.service h3 {
+  font-size: 22px;
+  margin: 12px 0;
+}
+
+.service p {
+  color: #62686d;
+}
+
+.number {
+  color: #ad4d20;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.dark {
+  background: #20262b;
+  color: white;
+}
+
+.dark p {
+  color: #d0d5d8;
+}
+
+.cities {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(140px,1fr));
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.city {
+  border: 1px solid #566069;
+  padding: 15px;
+  border-radius: 4px;
+  text-align: center;
+}
+
+.quote {
+  max-width: 800px;
+  margin: auto;
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 5px 30px #0000000c;
+}
+
+label {
+  display: block;
+  font-size: 14px;
+  font-weight: bold;
+  margin: 18px 0 6px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ccd0d3;
+  border-radius: 4px;
+  font-size: 16px;
+  background: #fafafa;
+  color: #20262b;
+}
+
+.dimensions {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 10px;
+}
+
+.area {
+  background: #f0f1f2;
+  padding: 15px;
+  margin-top: 20px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.notice {
+  font-size: 13px;
+  color: #62686d;
+}
+
+#result {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  background: #f0f1f2;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+footer {
+  background: #15191c;
+  color: #b8bec3;
+  padding: 40px 6%;
+  text-align: center;
+  font-size: 13px;
+}
+
+footer strong {
+  color: white;
+  font-size: 19px;
+  letter-spacing: 2px;
+}
+
+@media(max-width:600px) {
+  .hero {
+    padding: 75px 6%;
+  }
+
+  section {
+    padding: 45px 5%;
+  }
+
+  .quote {
+    padding: 20px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
+    IRON STEEL
+    <small>CONSTRUCTION</small>
+  </div>
+
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#locations">Locations</a>
+    <a href="#quote">Get a Quote</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="hero-content">
+    <div class="eyebrow">EAST TEXAS | METAL BUILDINGS</div>
+
+    <h1>Built Strong.<br>Built for Texas.</h1>
+
+    <p>
+      Your land. Your vision. Your next building.
+      Explore metal building solutions for your home,
+      business, ranch or workshop.
+    </p>
+
+    <a class="button" href="#quote">
+      PLAN YOUR BUILDING
+    </a>
+  </div>
+</div>
+
+<section id="services">
+  <div class="container">
+
+    <div class="eyebrow">BUILDING SOLUTIONS</div>
+
+    <h2>What Are You Building?</h2>
+
+    <p class="section-intro">
+      From personal workshops to commercial spaces,
+      start planning a building that fits your needs.
+    </p>
+
+    <div class="grid">
+
+      <div class="service">
+        <div class="number">01</div>
+        <h3>Metal Workshops</h3>
+        <p>
+          Space for equipment, tools, vehicles
+          and your next big project.
+        </p>
+        <a href="#quote">Plan your workshop</a>
+      </div>
+
+      <div class="service">
+        <div class="number">02</div>
+        <h3>Barndominiums</h3>
+        <p>
+          Explore steel building options
+          for your future country home.
+        </p>
+        <a href="#quote">Plan your barndominium</a>
+      </div>
+
+      <div class="service">
+        <div class="number">03</div>
+        <h3>Garages & Storage</h3>
+        <p>
+          Protect your vehicles, equipment,
+          recreational toys and investments.
+        </p>
+        <a href="#quote">Plan your garage</a>
+      </div>
+
+      <div class="service">
+        <div class="number">04</div>
+        <h3>Agricultural Buildings</h3>
+        <p>
+          Practical building options for
+          farms, ranches and rural properties.
+        </p>
+        <a href="#quote">Plan your barn</a>
+      </div>
+
+      <div class="service">
+        <div class="number">05</div>
+        <h3>Commercial Buildings</h3>
+        <p>
+          Explore space for business operations,
+          inventory and equipment.
+        </p>
+        <a href="#quote">Plan your project</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="dark">
+  <div class="container">
+    <div class="eyebrow">OUR APPROACH</div>
+    <h2>Construction Starts With a Plan.</h2>
+
+    <div class="grid">
+      <div>
+        <div class="number">01</div>
+        <h3>Tell Us Your Vision</h3>
+        <p>Choose your building type, dimensions and location.</p>
+      </div>
+
+      <div>
+        <div class="number">02</div>
+        <h3>Explore Your Options</h3>
+        <p>Identify the materials and services your project requires.</p>
+      </div>
+
+      <div>
+        <div class="number">03</div>
+        <h3>Prepare for Construction</h3>
+        <p>Review pricing and contractor availability before committing.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="locations" class="dark">
+  <div class="container">
+    <div class="eyebrow">OUR INITIAL MARKET</div>
+    <h2>Focused on East Texas.</h2>
+
+    <p>
+      Planning projects in and around the following communities.
+      Service availability is subject to confirmation.
+    </p>
+
+    <div class="cities">
+      <div class="city">Longview</div>
+      <div class="city">Tyler</div>
+      <div class="city">Gladewater</div>
+      <div class="city">Kilgore</div>
+      <div class="city">Gilmer</div>
+      <div class="city">Marshall</div>
+      <div class="city">Henderson</div>
+      <div class="city">Lindale</div>
+      <div class="city">Canton</div>
+      <div class="city">Mineola</div>
+    </div>
+  </div>
+</section>
+
+<section id="quote">
+  <div class="quote">
+
+    <div class="eyebrow">PROJECT PLANNER</div>
+    <h2>Design Your Building</h2>
+
+    <p>
+      Tell us what you have in mind.
+      Start by creating your project specifications.
+    </p>
+
+    <form id="quoteForm">
+
+      <label for="type">Building type</label>
+      <select id="type" required>
+        <option>Metal Workshop</option>
+        <option>Barndominium</option>
+        <option>Garage</option>
+        <option>Agricultural Building</option>
+        <option>Commercial Building</option>
+        <option>Other Construction Project</option>
+      </select>
+
+      <div class="dimensions">
+
+        <div>
+          <label for="width">Width (ft)</label>
+          <input id="width" type="number" min="1" max="1000" value="40" required>
+        </div>
+
+        <div>
+          <label for="length">Length (ft)</label>
+          <input id="length" type="number" min="1" max="1000" value="60" required>
+        </div>
+
+        <div>
+          <label for="height">Height (ft)</label>
+          <input id="height" type="number" min="1" max="100" value="14" required>
+        </div>
+
+      </div>
+
+      <div class="area">
+        Building size: <span id="area">2,400</span> sq. ft.
+      </div>
+
+      <label for="foundation">Do you need a concrete foundation?</label>
+      <select id="foundation">
+        <option>Yes</option>
+        <option>No</option>
+        <option>Not sure</option>
+      </select>
+
+      <label for="land">Do you already own the land?</label>
+      <select id="land">
+        <option>Yes</option>
+        <option>No</option>
+        <option>Currently purchasing</option>
+      </select>
+
+      <label for="timeline">When would you like to build?</label>
+      <select id="timeline">
+        <option>As soon as possible</option>
+        <option>Within 3 months</option>
+        <option>Within 6 months</option>
+        <option>Within a year</option>
+        <option>Just researching</option>
+      </select>
+
+      <label for="zip">Project ZIP code</label>
+      <input id="zip" type="text" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" placeholder="75601" required>
+
+      <label for="notes">Additional project details</label>
+      <textarea id="notes" rows="4" placeholder="Doors, windows, insulation or other requirements..."></textarea>
+
+      <br><br>
+
+      <button class="button" type="submit">
+        GENERATE PROJECT SUMMARY
+      </button>
+
+      <p class="notice">
+        Project planning preview. Online quote submissions
+        are not yet enabled. No payment is required.
+      </p>
+
+      <div id="result" hidden></div>
+
+    </form>
+  </div>
+</section>
+
+<footer>
+  <strong>IRON STEEL CONSTRUCTION</strong>
+  <p>East Texas | Metal Building Solutions</p>
+  <p>ironsteelconstruction.com</p>
+  <p>© <span id="year"></span> Iron Steel Construction.</p>
+</footer>
+
+<script>
+const get = id => document.getElementById(id);
+
+function updateArea() {
+  const width = Math.max(0, Number(get('width').value));
+  const length = Math.max(0, Number(get('length').value));
+  get('area').textContent = (width * length).toLocaleString();
+}
+
+get('width').addEventListener('input', updateArea);
+get('length').addEventListener('input', updateArea);
+
+get('quoteForm').addEventListener('submit', function(event) {
+  event.preventDefault();
+
+  const summary = [
+    'YOUR PROJECT SUMMARY',
+    '',
+    'Building: ' + get('type').value,
+    'Dimensions: ' + get('width').value + ' x ' +
+      get('length').value + ' x ' + get('height').value + ' ft',
+    'Floor area: ' + get('area').textContent + ' sq. ft.',
+    'Foundation: ' + get('foundation').value,
+    'Land ownership: ' + get('land').value,
+    'Timeline: ' + get('timeline').value,
+    'ZIP code: ' + get('zip').value,
+    'Notes: ' + get('notes').value,
+    '',
+    'This is a project summary, not a price quote.',
+    'No information has been submitted.'
+  ].join('\n');
+
+  get('result').textContent = summary;
+  get('result').hidden = false;
+  get('result').scrollIntoView({behavior:'smooth'});
+});
+
+get('year').textContent = new Date().getFullYear();
+updateArea();
+</script>
+
+</body>
+</html>
