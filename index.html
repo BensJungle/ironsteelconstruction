@@ -210,7 +210,7 @@ input, select, textarea {
 
 .dimensions {
   display: grid;
-  grid-template-columns: repeat(3,1fr);
+  grid-template-columns: repeat(3,minmax(0,1fr));
   gap: 10px;
 }
 
@@ -249,6 +249,12 @@ footer strong {
   letter-spacing: 2px;
 }
 
+footer a {
+  color: #e49a61;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
 @media(max-width:600px) {
   .hero {
     padding: 75px 6%;
@@ -260,6 +266,10 @@ footer strong {
 
   .quote {
     padding: 20px;
+  }
+
+  form .button {
+    width: 100%;
   }
 }
 </style>
@@ -426,7 +436,7 @@ footer strong {
 
     <p>
       Tell us what you have in mind.
-      Start by creating your project specifications.
+      Create your project specifications and request a quote.
     </p>
 
     <form id="quoteForm">
@@ -491,20 +501,40 @@ footer strong {
       <input id="zip" type="text" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" placeholder="75601" required>
 
       <label for="notes">Additional project details</label>
-      <textarea id="notes" rows="4" placeholder="Doors, windows, insulation or other requirements..."></textarea>
+      <textarea id="notes" rows="4" maxlength="1500" placeholder="Doors, windows, insulation or other requirements..."></textarea>
+
+      <h3>Your Contact Information</h3>
+
+      <label for="customerName">Full name</label>
+      <input id="customerName" type="text" autocomplete="name" placeholder="Your full name" required>
+
+      <label for="customerPhone">Phone number</label>
+      <input id="customerPhone" type="tel" autocomplete="tel" placeholder="Your phone number" required>
+
+      <label for="customerEmail">Email address</label>
+      <input id="customerEmail" type="email" autocomplete="email" placeholder="Your email address" required>
 
       <br><br>
 
       <button class="button" type="submit">
-        GENERATE PROJECT SUMMARY
+        EMAIL PROJECT TO REQUEST A QUOTE
       </button>
 
       <p class="notice">
-        Project planning preview. Online quote submissions
-        are not yet enabled. No payment is required.
+        No payment is required. This button opens your email
+        application with your project details filled in.
+        Press Send in your email application to complete your request.
       </p>
 
       <div id="result" hidden></div>
+
+      <p class="notice">
+        Having trouble sending your request?
+        Email us directly at
+        <a href="mailto:quotes@ironsteelconstruction.com">
+          quotes@ironsteelconstruction.com
+        </a>.
+      </p>
 
     </form>
   </div>
@@ -513,12 +543,19 @@ footer strong {
 <footer>
   <strong>IRON STEEL CONSTRUCTION</strong>
   <p>East Texas | Metal Building Solutions</p>
+  <p>
+    <a href="mailto:quotes@ironsteelconstruction.com">
+      quotes@ironsteelconstruction.com
+    </a>
+  </p>
   <p>ironsteelconstruction.com</p>
   <p>© <span id="year"></span> Iron Steel Construction.</p>
 </footer>
 
 <script>
 const get = id => document.getElementById(id);
+
+const businessEmail = 'quotes@ironsteelconstruction.com';
 
 function updateArea() {
   const width = Math.max(0, Number(get('width').value));
@@ -532,26 +569,45 @@ get('length').addEventListener('input', updateArea);
 get('quoteForm').addEventListener('submit', function(event) {
   event.preventDefault();
 
+  updateArea();
+
   const summary = [
-    'YOUR PROJECT SUMMARY',
+    'NEW PROJECT QUOTE REQUEST',
     '',
+    'CUSTOMER INFORMATION',
+    'Name: ' + get('customerName').value,
+    'Phone: ' + get('customerPhone').value,
+    'Email: ' + get('customerEmail').value,
+    '',
+    'PROJECT SPECIFICATIONS',
     'Building: ' + get('type').value,
     'Dimensions: ' + get('width').value + ' x ' +
       get('length').value + ' x ' + get('height').value + ' ft',
     'Floor area: ' + get('area').textContent + ' sq. ft.',
-    'Foundation: ' + get('foundation').value,
+    'Concrete foundation: ' + get('foundation').value,
     'Land ownership: ' + get('land').value,
     'Timeline: ' + get('timeline').value,
     'ZIP code: ' + get('zip').value,
-    'Notes: ' + get('notes').value,
+    'Notes: ' + (get('notes').value || 'None'),
     '',
-    'This is a project summary, not a price quote.',
-    'No information has been submitted.'
+    'Please contact me regarding pricing and availability.'
   ].join('\n');
 
-  get('result').textContent = summary;
+  const subject = 'New Quote Request - ' +
+    get('type').value + ' - ' + get('zip').value;
+
+  const emailLink = 'mailto:' + businessEmail +
+    '?subject=' + encodeURIComponent(subject) +
+    '&body=' + encodeURIComponent(summary);
+
+  get('result').textContent =
+    summary + '\n\nYour email draft is ready. ' +
+    'Press Send in your email application. ' +
+    'Your request has not been submitted automatically.';
+
   get('result').hidden = false;
-  get('result').scrollIntoView({behavior:'smooth'});
+
+  window.location.href = emailLink;
 });
 
 get('year').textContent = new Date().getFullYear();
